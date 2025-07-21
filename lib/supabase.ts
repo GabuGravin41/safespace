@@ -1,9 +1,9 @@
 import { createClient } from "@supabase/supabase-js"
 
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://orhopinsmaolpproslca.supabase.co"
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://fuxlqkzbzwqwbctfnsdz.supabase.co"
 const supabaseAnonKey =
   process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ||
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9yaG9waW5zbWFvbHBwcm9zbGNhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTI0NjgyMzQsImV4cCI6MjA2ODA0NDIzNH0.QK64nGbMbAWZCJ5XL2b2wpWksF1LzZycMBfeNlH48J0"
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ1eGxxa3piendxd2JjdGZuc2R6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTMwOTI4NjYsImV4cCI6MjA2ODY2ODg2Nn0.t1NU6epsWGNRmHdFftjV09DlwOIy4_OZyTxsqkzBxwk"
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey)
 
